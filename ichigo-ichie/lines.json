@@ -1,0 +1,8 @@
+[
+  {"id": "L1", "text": "我们总以为，明天还会再来。", "voice": "zh-CN-YunxiNeural", "rate": "-8%"},
+  {"id": "L2", "text": "忙着赶路，却很少真正停在当下。", "voice": "zh-CN-YunxiNeural", "rate": "-8%"},
+  {"id": "L3", "text": "直到所有的日子，都活成了重复。", "voice": "zh-CN-YunxiNeural", "rate": "-4%"},
+  {"id": "L4", "text": "十六世纪的茶道，把这叫作一期一会。", "voice": "zh-CN-YunxiNeural", "rate": "-10%", "asr": "十六世纪的茶道 把这叫做义气遗会。"},
+  {"id": "L5", "text": "一生只有这一次的相会，不再重来。", "voice": "zh-CN-YunxiNeural", "rate": "-10%"},
+  {"id": "L6", "text": "慢下来，好好接住眼前的这一刻。", "voice": "zh-CN-YunxiNeural", "rate": "-12%"}
+]

@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'NotoSerifSC';
+  src: url(NotoSerifSC-Medium.woff2) format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'MaShanZheng';
+  src: url(MaShanZheng.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}

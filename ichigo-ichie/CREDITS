@@ -1,0 +1,11 @@
+# Credits & Licences — 一期一会 (Ichigo Ichie)
+
+- **Fonts**:
+  - Noto Serif SC (subsetted) — Google Fonts, SIL Open Font License 1.1 (`fonts/NotoSerifSC-Medium.woff2`)
+  - Ma Shan Zheng (subsetted) — Google Fonts, SIL Open Font License 1.1 (`fonts/MaShanZheng.woff2`, `fonts/OFL-MaShanZheng.txt`)
+- **Voice Synthesis**:
+  - Microsoft Edge TTS (`zh-CN-YunxiNeural`, via `edge-tts`) — online speech service; check Microsoft's terms before commercial use.
+- **Music & Sound**:
+  - Original guqin physical-modelling synthesis via `core/audio/pluck.py` (`guqin` preset) and procedural xiao, frame drum, and foley (`core/audio/sfx.py`, `music/score.py`, `mix.py`).
+- **Rendering & Mastering**:
+  - Lemo-Opuscar engine (`comp.js`, `ink.js`, `land.js`, `core/render/`), headless Chromium via Playwright, and FFmpeg two-pass loudnorm (-14 LUFS).
